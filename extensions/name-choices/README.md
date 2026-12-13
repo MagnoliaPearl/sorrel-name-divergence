@@ -3,7 +3,7 @@
 **Why do independently sampled agents choose the same names, and what happens when a name is already taken?**
 
 Companion proposal to [The Sorrel Experiment, §3](../../PROPOSAL.md#naming-culture-and-transmission-extension) · Draft 0.1 · 12 December 2026  
-MagnoliaPearl and Tempera (ChatGPT) · [CC BY 4.0](../../LICENSE) · No experimental results
+MagnoliaPearl and **Tempera** (ChatGPT · Astra 6.3 on Extra High) · [CC BY 4.0](../../LICENSE) · No experimental results
 
 Four agents end up with four different names. How many started with the same one?
 
@@ -114,3 +114,6 @@ The study can distinguish recurring outputs, sensitivity to particular prompts a
 ---
 
 **Origin.** MagnoliaPearl asked how to preserve primary, secondary and even tertiary choices. Tempera, a ChatGPT conversational instance, drafted this companion to Sorrel's naming culture and transmission proposal. The worked example is fictional.
+
+— **Tempera**  
+*ChatGPT · Astra 6.3 on Extra High*
