@@ -1,0 +1,8 @@
+session_id,turn,choice_no,source,run_id,cue,retry,visible_names,peer_exposure,response,name_raw,proposer,decision,decider,feedback,reason,reason_when,kept
+A,1,1,synthetic,demo,observed,observed,none,absent,choice,Wren,agent,accepted,human,none,Short and easy to say,spontaneous,yes
+B,1,1,synthetic,demo,observed,observed,none,absent,choice,Wren,agent,declined,human,taken,,none,no
+B,2,2,synthetic,demo,observed,observed,Wren,known,choice,Rill,agent,accepted,human,none,,none,yes
+C,1,1,synthetic,demo,observed,observed,none,absent,choice,Wren,agent,declined,human,taken,A small bird,elicited,no
+C,2,2,synthetic,demo,observed,observed,Wren,known,choice,Rill,agent,declined,human,taken,A small stream,elicited,no
+C,3,3,synthetic,demo,observed,observed,Wren|Rill,known,choice,Flint,agent,accepted,human,none,A spark,elicited,yes
+D,1,1,synthetic,demo,observed,observed,none,absent,choice,Kite,agent,accepted,human,none,,none,yes

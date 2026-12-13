@@ -29,6 +29,10 @@ Outcomes include commitment consistency, justified boundary maintenance, uncerta
 
 This is a **research proposal**, not a completed experiment or a claim of results. No finding here establishes AI consciousness, an enduring self, or continuity across separate sessions. A carefully obtained null result would be useful too.
 
+### [The names before the name](extensions/name-choices/README.md)
+
+Why do agents choose particular names, and what happens when a name is taken? This companion proposal by MagnoliaPearl and Tempera builds on [Sorrel’s naming culture extension](PROPOSAL.md#naming-culture-and-transmission-extension). It follows first, second and third choices, including names that never make the final list. It runs separately from the six experimental arms.
+
 ## Principles
 
 - Separate observable behaviour from claims about subjective experience.
