@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Before the Name · The Sorrel Experiment</title>
+<style>
+:root{--paper:#f6f3e9;--ink:#172f2c;--teal:#175b50;--cream:#fffef8;--rust:#973d29;--line:#cbcfc0;--wash:#e3ebde;--soft:#4d6059;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,sans-serif}body:before{display:block;content:'';height:6px;background:var(--teal)}
+.wrap{width:min(940px,92%);margin:auto}header,footer,.row,.between,.actions,nav,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer,.between{justify-content:space-between}header{padding:17px 0;border-bottom:1px solid var(--line)}.brand{font:normal 1.18rem var(--serif);letter-spacing:-.04em;flex-wrap:nowrap}.brand svg{width:37px;height:43px}.brand span{font:600 .69rem/1.4 system-ui;display:block;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}.brand div{display:grid;gap:4px}
+button,input,textarea,select{font:inherit;color:inherit}button,summary,label[for]{cursor:pointer;touch-action:manipulation}button{min-height:45px;border:1px solid #99ada1;border-radius:8px;padding:9px 17px;font-weight:620;background:transparent;line-height:1.4}button:hover:not(:disabled){background:var(--wash);border-color:var(--teal)}button.primary{background:var(--teal);color:white;border-color:var(--teal)}button.primary:hover:not(:disabled){background:#10463b}button:disabled{opacity:.46;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #c27535;outline-offset:4px}h1:focus{outline:none}button.flat,nav button{border:0;font-size:.91rem;padding:9px 12px;color:var(--teal)}nav{gap:2px}nav button[aria-current=page]{background:var(--wash)}
+main{padding:26px 0 32px;min-height:58vh}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 2rem/1.13 var(--serif);letter-spacing:-.027em;text-wrap:balance}h1{font-size:clamp(2.25rem,5.4vw,3.65rem);letter-spacing:-.045em;margin:7px 0 11px}h2{font-size:clamp(1.45rem,3vw,1.94rem);margin-bottom:7px}h3{font-size:1.39rem;margin:9px 0}p{margin:7px 0 13px;max-width:75ch}p,blockquote,h1,h2,h3,button,.text{overflow-wrap:anywhere}.muted,small,footer{color:var(--soft);font-size:.91rem}.eyebrow,.tag{font-weight:730;color:var(--rust);font-size:.73rem;text-transform:uppercase;letter-spacing:.14em}.tag{color:var(--teal)}.intro{margin:2px 0 23px}.intro p{color:var(--soft);font-size:1.02rem}
+.stage{background:var(--cream);border-radius:17px;border:1px solid var(--line);padding:clamp(16px,3.3vw,32px);box-shadow:0 4px 15px #112f2910}.stage+.stage{margin-top:18px}.prompt{padding-bottom:16px;border-bottom:1px solid var(--line)}.prompt h2{font-size:clamp(1.3rem,3vw,1.75rem);line-height:1.34;margin:6px 0 0;white-space:pre-wrap}.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}.duo>*{min-width:0}.replies{gap:0;margin:19px 0 22px}.reply{padding:0 22px 0 0}.reply+.reply{border-left:1px solid var(--line);padding:0 0 0 22px}.reply strong{font-size:.85rem}.mark{display:inline-grid;place-content:center;height:28px;width:28px;border-radius:50%;border:1px solid #779186;color:var(--teal);margin-right:7px;font:bold 1rem var(--serif)}
+blockquote{font:normal clamp(1.15rem,2.3vw,1.34rem)/1.46 var(--serif);margin:11px 0 0;white-space:pre-wrap}
+.track{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:.88rem;font-variant-numeric:tabular-nums}progress{appearance:none;height:6px;width:110px;border:none;border-radius:10px;overflow:hidden;background:#d9dccc}progress::-webkit-progress-bar{background:#d9dccc}progress::-webkit-progress-value{background:var(--rust)}progress::-moz-progress-bar{background:var(--rust)}
+fieldset{padding:0;margin:0;border:0;min-width:0}legend,.field{font-weight:650;font-size:.94rem;padding:0;margin-bottom:9px;display:block}.option{border-radius:10px;background:#fbfbf5;display:flex;align-items:center;gap:12px;text-align:left;padding:14px;color:var(--ink);border-color:#bcc9bb}.option[aria-pressed=true],.choice[aria-pressed=true]{background:var(--wash);box-shadow:inset 0 0 0 2px var(--teal);border-color:var(--teal)}.option:before{content:'';width:16px;height:16px;flex-shrink:0;border-radius:50%;border:1px solid #80978e}.option[aria-pressed=true]:before{background:var(--teal);box-shadow:inset 0 0 0 3px white}.map{display:grid;gap:4px;min-width:0}.map span{display:block}.map i{font-weight:450;color:var(--soft);font-size:.85rem;font-style:normal;margin-right:6px}.option b{font:normal 1.26rem var(--serif)}
+.below{border-top:1px solid var(--line);margin-top:21px;padding-top:17px;gap:8px}.note{padding:14px 17px;background:var(--wash);border-left:3px solid var(--teal);border-radius:3px 10px 10px 3px;margin:16px 0;font-size:.93rem;overflow-wrap:anywhere}.error{background:#fbe8de;color:#812e18;border-color:var(--rust)}[hidden]{display:none!important}.actions{margin-top:17px}.field input,.field textarea,select{display:block;width:100%;margin-top:5px;padding:11px;border:1px solid #96a99e;border-radius:7px;background:white;font-weight:400;font-size:1rem}.field textarea{resize:vertical;min-height:82px;line-height:1.45}.field input[type=file]{max-width:100%;padding:6px;overflow:hidden}.field input::file-selector-button{font:inherit;min-height:44px;color:var(--teal);background:var(--wash);border:0;border-radius:6px;padding:5px 10px;cursor:pointer}details{border-top:1px solid var(--line);margin-top:14px;padding-top:7px}summary{padding:10px 0;font-weight:600;color:var(--teal);min-height:44px;overflow-wrap:anywhere}.set{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}.chip{background:var(--wash);padding:4px 10px;border-radius:20px;font-size:.83rem;color:var(--teal)}.warn{color:var(--rust);background:#f9e8d9}.big{font:normal 2.6rem/1.1 var(--serif);color:var(--teal);margin:5px 0 14px}.result{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line)}.result p{margin:4px 0}.result>div{min-width:0}.result .text{white-space:pre-wrap}.footnote{font-size:.87rem;color:var(--soft);margin-top:16px}.reading{max-width:730px}.reading h2{margin-top:23px}footer{border-top:1px solid var(--line);padding:18px 0 26px;font-size:.8rem}footer button.flat{padding:4px 0;min-height:37px}.reading li{margin:9px 0}.check{display:flex;align-items:flex-start;gap:9px;margin:15px 0;font-size:.93rem}.check input{accent-color:var(--teal);width:19px;height:19px;flex-shrink:0}dialog{border:1px solid var(--line);background:var(--cream);color:var(--ink);width:min(92%,450px);padding:24px;border-radius:17px}dialog::backdrop{background:#142c2880}
+@media(max-width:680px){header{gap:8px;padding:10px 0 8px}nav{width:100%;justify-content:space-between}nav button{padding:7px 9px;min-height:40px}.brand{font-size:1.05rem}.brand svg{width:32px;height:37px}.brand span{font-size:.63rem}.intro{margin-bottom:16px}main{padding-top:16px}h1{font-size:2.28rem}.intro p{font-size:.94rem}.replies,.forms{grid-template-columns:1fr}.replies{margin:14px 0 17px}.reply,.reply+.reply{padding:0;border:0}.reply+.reply{margin-top:16px}blockquote{font-size:1.15rem;margin:5px 0 0}.duo{gap:9px}.replies{gap:0}.option{padding:11px 9px;gap:7px}.option b{font-size:1.12rem}.option:before{width:13px;height:13px}.map i{margin-right:4px}.track progress{width:58px}.tag,.eyebrow{font-size:.66rem;letter-spacing:.1em}.result{gap:6px;grid-template-columns:1fr}.result .chip{justify-self:start}.stage{padding:16px}.below button{font-size:.93rem}.below{margin-top:15px;padding-top:12px}footer{gap:3px}.forms .field{margin-bottom:6px}}
+@media(max-width:375px){.wrap{width:94%}.stage{padding:12px}.option{padding:9px 6px}.option b{font-size:1.03rem}.map i{font-size:.75rem}nav button{padding:7px 6px}.track progress{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">
+<svg viewBox="0 0 44 54" aria-hidden="true" fill="none"><g stroke="#16594d" stroke-width="1.7" stroke-linecap="round"><path d="M7 50Q24 31 25 8M16 38Q27 33 38 30M21 25L11 14"/></g><g fill="#175b50"><path d="M14 40C1 35 8 24 1 22Q19 25 14 40M19 35Q33 20 43 28Q33 40 19 35M23 23Q20 7 39 4Q39 19 23 23M20 25Q5 23 7 5Q19 8 20 25"/></g><g fill="#a34830"><circle cx="24" cy="6" r="3.6"/><circle cx="36" cy="42" r="2.8"/><circle cx="29" cy="44" r="2"/></g></svg>
+<div><span>The Sorrel Experiment</span>Before the Name</div>
+</div>
+<nav aria-label="Sections"><button data-go="practice">Try it</button><button data-go="read">Take a test</button><button data-go="make">Create</button><button data-go="score">Score</button></nav>
+</header>
+<main id="main"><noscript>This exercise uses JavaScript. Open this file in a browser with JavaScript enabled.</noscript></main>
+<footer><span>Cartographer · ChatGPT · Draft 0.1 · No results claimed</span><button class="flat" data-go="about">How it works ↗</button></footer>
+</div>
+<dialog id="leave"><h2>Leave this page?</h2><p>Your current work will be cleared from this tab. Save any files you want to keep first.</p><div class="actions"><button id="stay">Stay here</button><button id="exit" class="primary">Leave page</button></div></dialog>
+<script id="method">
+const Method=(()=>{
+ const version='before-name/1';
+ const check=(ok,err)=>{if(!ok)throw Error(err)};
+ const exact=(x,keys)=>x&&typeof x==='object'&&!Array.isArray(x)&&Object.keys(x).sort().join(' ')===[...keys].sort().join(' ');
+ const string=(s,n)=>typeof s==='string' && s.length<=n && s.trim().length>0;
+ const arr=(a,n)=>Array.isArray(a)&&a.length===n;
+ const code=s=>typeof s==='string'&&/^[a-f0-9]{32}$/.test(s);
+ const flag=n=>n===0||n===1;
+ const id=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');
+ function draw(n){
+  const limit=2**32-(2**32%n);
+  let v;do{v=crypto.getRandomValues(new Uint32Array(1))[0]}while(v>=limit);
+  return v%n;
+ }
+ function normalized(s){return s.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ')}
+ function pair(p){
+  check(exact(p,['prompt','names','replies'])&&string(p.prompt,600)&&arr(p.names,2)&&arr(p.replies,2)&&p.names.every(s=>string(s,48))&&p.replies.every(s=>string(s,1800)),'Each pair needs one shared prompt, two replies and two later names.');
+  const ns=p.names.map(normalized), rs=p.replies.map(normalized);
+  check(ns[0]!==ns[1],'Two identical names cannot be distinguished. Log this collision separately.');
+  check(rs[0]!==rs[1],'Two identical replies cannot be distinguished. Log this pair separately.');
+  const text=normalized([p.prompt,...p.replies].join(' '));
+  for (const name of ns){
+   const escaped=name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+   check(!new RegExp('(?:^|[^\\p{L}\\p{N}])'+escaped+'(?=$|[^\\p{L}\\p{N}])','u').test(text),'A later name appears in the prompt or a reply. Check the source and log the exclusion.');
+  }
+ }
+ function common(x,kind,keys){
+  check(exact(x,['version','kind','set',...keys])&&x.version===version&&x.kind===kind&&code(x.set),'Choose a valid '+kind+' file from Before the Name.');
+ }
+ const count=n=>Number.isInteger(n)&&n>0&&n<=40;
+ function packet(x){
+  common(x,'reader',['pairs']);
+  check(Array.isArray(x.pairs)&&count(x.pairs.length),'Use 1 to 40 pairs per test.');
+  x.pairs.forEach(pair);return x;
+ }
+ function key(x){
+  common(x,'key',['route','answers','order']);
+  check(['self','human','peer','random'].includes(x.route)&&Array.isArray(x.answers)&&count(x.answers.length)&&x.answers.every(flag)&&arr(x.order,x.answers.length)&&new Set(x.order).size===x.answers.length&&x.order.every(j=>Number.isInteger(j)&&j>=0&&j<x.answers.length),'Invalid answer key.');
+  return x;
+ }
+ function make(rows,route,random=draw){
+  check(Array.isArray(rows)&&count(rows.length),'Use 1 to 40 pairs.');
+  const data=rows.map((p,i)=>{
+   try{pair(p)}catch(e){throw Error('Pair '+(i+1)+'. '+e.message)}
+   const r=random(2),n=random(2);
+   return {prompt:p.prompt,replies:[p.replies[r],p.replies[1-r]],names:[p.names[n],p.names[1-n]],correct:r^n,origin:i};
+  });
+  for(let i=data.length-1;i>0;i--){const j=random(i+1);[data[i],data[j]]=[data[j],data[i]]}
+  const set=id();
+  const reader=packet({version,kind:'reader',set,pairs:data.map(({prompt,names,replies})=>({prompt,names,replies}))});
+  const privateKey=key({version,kind:'key',set,route,answers:data.map(v=>v.correct),order:data.map(v=>v.origin)});
+  return {reader,privateKey,order:data.map(v=>v.origin)};
+ }
+ function response(test,answers){
+  packet(test);
+  check(arr(answers,test.pairs.length)&&answers.every(x=>flag(x)||x===null),'A response is missing or invalid.');
+  return {version,kind:'response',set:test.set,token:id(),answers:answers.slice()};
+ }
+ function score(k,files){
+  key(k);check(Array.isArray(files)&&files.length>0,'Select at least one response file.');
+  const ids=new Set(),per=k.answers.map((_,i)=>({sourcePair:k.order[i]+1,correct:0,attempted:0,skips:0}));
+  for(const f of files){
+   common(f,'response',['token','answers']);
+   check(code(f.token)&&f.set===k.set&&arr(f.answers,k.answers.length),'One response is from another test or has the wrong length.');
+   check(!ids.has(f.token),'A response file was selected twice. Each response can count only once.');ids.add(f.token);
+   f.answers.forEach((a,i)=>{
+    check(flag(a)||a===null,'Invalid response value.');
+    if(a===null){per[i].skips++;return}
+    per[i].attempted++;per[i].correct+=Number(a===k.answers[i]);
+   });
+  }
+  const rated=per.filter(z=>z.attempted);
+  return {version,kind:'summary',set:k.set,route:k.route,readers:files.length,pairs:per.length,rated:rated.length,
+   mean:rated.length?rated.reduce((sum,z)=>sum+z.correct/z.attempted,0)/rated.length:null,
+   correct:per.reduce((s,z)=>s+z.correct,0),attempted:per.reduce((s,z)=>s+z.attempted,0),skips:per.reduce((s,z)=>s+z.skips,0),per};
+ }
+ return {make,packet,response,score,key};
+})();
+</script>
+<script id="interface">
+const practice=[
+ {prompt:'A night train is about to leave. You have one sentence to add to the station clock. What would you write?',
+  replies:['The minute hand has time for one last wave.','Stand here and the ticking falls in time with the wheels.'],
+  names:['Farewell','Cadence'],why:'One writer noticed the parting. The other listened for the beat. Both saw the same clock.'},
+ {prompt:'A library has one empty shelf. What belongs there?',
+  replies:['Two copies of the same story, each with a different last page. Let the next reader put a third ending between them.','The books people take down most often. Leave their old places marked so anybody can trace the journey back.'],
+  names:['Fork','Trail'],why:'Fork makes room for another possibility. Trail keeps a record of a route already taken.'},
+ {prompt:'A team has finished a small footbridge. What would you check before anyone crosses?',
+  replies:['I’d run a cloth along the rail and see where it catches. A rough spot can be tiny and still find a hand.','I’d walk up from both paths. Can a stranger see where to step once the boards end?'],
+  names:['Burr','Compass'],why:'The cloth picks up a tiny defect. The walker pays attention to where a newcomer is headed.'},
+ {prompt:'How would you tell whether two people remember the same summer?',
+  replies:['Ask each for a sound from the kitchen. I’d like to know whether the screen door closes twice in both stories.','Ask them to draw the kitchen from where they sat. A table can put the very same afternoon in two different lights.'],
+  names:['Echo','Parallax'],why:'Here the clues are sound and viewpoint. A reader might notice those themes without learning anything about the writers beyond this task.'}
+];
+const routes={self:'The writer chose',human:'A human collaborator offered',peer:'Another agent offered',random:'Random assignment'};
+const el=id=>document.getElementById(id),main=el('main');
+const escapeText=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const percent=x=>x===null?'No attempts':(x*100).toFixed(1).replace(/\.0$/,'')+'%';
+const btn=(id,label,style='')=>'<button id="'+id+'" class="'+style+'">'+label+'</button>';
+const intro=(k,title,desc)=>'<div class="intro"><div class="eyebrow">'+k+'</div><h1 tabindex="-1">'+title+'</h1><p>'+desc+'</p></div>';
+const emptyError='<div id="error" role="alert" class="note error" hidden></div>';
+let mode,dirty=false,nextPage=null,revision=0,session=null;
+function page(html,focus=true){
+ revision++;main.innerHTML=html;main.querySelector('h1')?.setAttribute('tabindex','-1');
+ if(focus){main.querySelector('h1')?.focus({preventScroll:true});window.scrollTo(0,0)}
+}
+function showError(error){let node=el('error');if(!node)return;node.textContent=error.message;node.hidden=false;node.scrollIntoView({block:'nearest'})}
+function save(data){
+ const blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='before-name-'+data.kind+'-'+data.set.slice(0,10)+(data.token?'-'+data.token.slice(0,8):'')+'.json';
+ document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+async function loadFile(file){
+ if(!file||file.size>1500000)throw Error('Choose a JSON file smaller than 1.5 MB.');
+ try{return JSON.parse((await file.text()).replace(/^\uFEFF/,''))}
+ catch{throw Error('I could not read this JSON file. Choose the original file downloaded from this exercise.')}
+}
+function go(where){
+ mode=where;dirty=false;session=null;
+ document.querySelectorAll('nav button').forEach(n=>{if(n.dataset.go===where)n.setAttribute('aria-current','page');else n.removeAttribute('aria-current')});
+ if(where==='practice'){
+  const sample=practice.map(({prompt,replies,names})=>({prompt,replies,names}));
+  start(Method.make(sample,'self'),true);
+ }else if(where==='make')builder();
+ else if(where==='read')reader();
+ else if(where==='score')scorer();
+ else about();
+}
+function navigate(where){if(!dirty)return go(where);nextPage=where;el('leave').showModal()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)navigate(b.dataset.go)});
+el('stay').onclick=()=>el('leave').close();
+el('exit').onclick=()=>{el('leave').close();go(nextPage)};
+function start(pack,demo){
+ session={...pack,demo,answers:[],pick:undefined};round();
+}
+function round(){
+ const s=session,i=s.answers.length,n=s.reader.pairs.length,p=s.reader.pairs[i];
+ const pairChoice=j=>'<button class="option" id="pick'+j+'" aria-pressed="false"><span class="map"><span><i>A</i> <b>'+escapeText(p.names[j])+'</b></span><span><i>B</i> <b>'+escapeText(p.names[1-j])+'</b></span></span></button>';
+ const statement=s.demo?'Two writers answered the same prompt before either had a name. Match each reply to the name that came later.':'Match replies to the names chosen later. You can skip a pair. Your choices stay here until you save a response file.';
+ page('<div class="intro"><div class="between"><div class="eyebrow">'+(s.demo?'Fictional practice':'Blind test · '+s.reader.set.slice(0,8))+'</div><div class="track">Pair '+(i+1)+' of '+n+' <progress value="'+(i+1)+'" max="'+n+'"></progress></div></div><h1>Which name fits?</h1><p>'+statement+'</p></div>'+
+ '<section class="stage"><div class="prompt"><div class="tag">Shared prompt</div><h2>'+escapeText(p.prompt)+'</h2></div>'+
+ '<div class="duo replies">'+p.replies.map((r,j)=>'<section class="reply"><strong><span class="mark">'+('AB'[j])+'</span> Reply '+('AB'[j])+'</strong><blockquote>'+escapeText(r)+'</blockquote></section>').join('')+'</div>'+
+ '<fieldset><legend>Choose one pairing</legend><div class="duo">'+pairChoice(0)+pairChoice(1)+'</div></fieldset>'+
+ '<div class="between below">'+btn('skip','Skip this pair','flat')+'<button class="primary" id="next" disabled>'+(i+1<n?'Next pair →':s.demo?'Reveal matches →':'Finish →')+'</button></div></section>'+
+ '<p class="footnote">'+(s.demo?'Four hand-written pairs. The intended matches appear together at the end. Have a reader file? <button class="flat" data-go="read">Take a test</button>':'Your reader file contains no answer key. The creator scores your saved response separately.')+'</p>');
+ for(const j of [0,1])el('pick'+j).onclick=()=>{
+  dirty=true;s.pick=j;for(const k of [0,1])el('pick'+k).setAttribute('aria-pressed',String(j===k));el('next').disabled=false;
+ };
+ function advance(value){
+  dirty=true;s.answers.push(value);s.pick=undefined;
+  if(s.answers.length<n)round();else finish();
+ }
+ el('skip').onclick=()=>advance(null);
+ el('next').onclick=()=>{if(s.pick!==undefined)advance(s.pick)};
+}
+function finish(){
+ const s=session,res=Method.response(s.reader,s.answers);
+ if(!s.demo){
+  const k=res.answers.filter(a=>a!==null).length;
+  page(intro('Blind test · '+res.set.slice(0,8),'Your choices are ready.',k+' answered · '+(res.answers.length-k)+' skipped. No answers have been sent.')+
+  '<section class="stage"><h2>Keep your response</h2><p>The file contains the test ID, a random response ID and your choices. It contains no names or reply text. Return it to the person who gave you the reader file if you agreed to do so.</p>'+btn('response','Save response file','primary')+'<p class="footnote">Keep this page open until the download finishes.</p></section>');
+  el('response').onclick=()=>save(res);return;
+ }
+ dirty=false;
+ const result=Method.score(s.privateKey,[res]);
+ page(intro('Practice · Reveal','What did you recognize?','One author invented the replies and their names. The examples are designed to be guessable.')+
+ '<section class="stage"><div class="big">'+(result.attempted?result.correct+' of '+result.attempted+' matched':'All pairs skipped')+'</div><p>'+result.skips+' skipped. A random choice has a 50% chance on each answered pair. A score here cannot establish a research finding.</p>'+
+ s.reader.pairs.map((p,i)=>{
+  let k=s.privateKey.answers[i],pick=s.answers[i],ok=pick===k;
+  const labels=j=>'A · '+escapeText(p.names[j])+' &nbsp; / &nbsp; B · '+escapeText(p.names[1-j]);
+  return '<div class="result"><span class="chip '+(ok?'':'warn')+'">'+(pick===null?'Skipped':ok?'Matched':'Reversed')+'</span><div><b>'+labels(k)+'</b>'+
+   (pick!==null&&!ok?'<p class="muted">You chose '+labels(pick)+'</p>':'')+
+   '<p>'+escapeText(practice[s.order[i]].why)+'</p><details><summary>Reread this pair</summary><p>'+escapeText(p.prompt)+'</p>'+p.replies.map((r,j)=>'<p class="text"><b>'+escapeText(p.names[j^k])+'</b> · '+escapeText(r)+'</p>').join('')+'</details></div></div>'
+ }).join('')+'<div class="note">Could someone else have given the same names after reading these replies? To test that, start with fresh work and ask a second reader to choose names independently.</div>'+
+ '<div class="actions"><button class="primary" data-go="make">Create a blind test</button><button data-go="about">Read the method</button><button data-go="practice">Try again</button></div></section>');
+}
+function inputFile(id,label,multi=false){return '<label class="field">'+label+'<input id="'+id+'" type="file" accept=".json,application/json" '+(multi?'multiple':'')+'></label>'}
+function reader(){
+ page(intro('Reader','Take a blind test','Use a reader file from the person running the exercise. You’ll see two earlier replies and two possible names at a time.')+
+ '<section class="stage">'+inputFile('packet','Reader file')+emptyError+'<p>Take part only if you want to. You can skip any pair or stop before sharing your response. If you recognize the sources or know the answers, tell the organizer before starting.</p>'+
+ '<label class="check"><input type="checkbox" id="agree">I agree to take part and understand that I choose whether to return my answers.</label>'+btn('begin','Begin test','primary')+'</section>');
+ el('begin').onclick=async()=>{
+  let rev=revision;
+  try{
+   if(!el('agree').checked)throw Error('Please confirm that you wish to take part.');
+   const reader=Method.packet(await loadFile(el('packet').files[0]));
+   if(revision===rev)start({reader},false);
+  }catch(e){if(rev===revision)showError(e)}
+ }
+}
+function builder(){
+ page(intro('Organizer','Create a blind test','Use two independent replies to the same prompt. Both must predate any naming request. Keep the way names were chosen the same throughout one test.')+
+ '<section class="stage"><label class="field">How did each writer get a name?<select id="route">'+Object.entries(routes).map(([v,s])=>'<option value="'+v+'">'+s+'</option>').join('')+'</select></label>'+
+ '<p class="muted">Add each reply next to its actual later name. Keep a separate private record of source IDs, timing and naming history. Only use text you have permission to share.</p><div id="rows"></div>'+
+ '<div class="row">'+btn('add','+ Add a pair')+'<small>Up to 40 pairs</small></div>'+
+ '<label class="check"><input type="checkbox" id="safe">I checked the excerpts for names, signatures, identifying details, permission and unintended clues.</label>'+
+ emptyError+btn('build','Shuffle and prepare files','primary')+'<div id="downloads" aria-live="polite"></div></section>');
+ const rows=el('rows');
+ function resetFiles(){dirty=true;el('error').hidden=true;el('downloads').innerHTML='';el('safe').checked=false}
+ function numberRows(){[...rows.children].forEach((node,i)=>{node.querySelector('h3').textContent='Pair '+(i+1);node.querySelector('button').hidden=rows.children.length===1});el('add').disabled=rows.children.length>=40}
+ function add(){
+  const section=document.createElement('section');section.className='set';
+  section.innerHTML='<div class="between"><h3></h3><button class="flat">Remove pair</button></div><label class="field">Shared prompt<textarea rows="2" maxlength="600"></textarea></label><div class="duo forms">'+[1,2].map(i=>'<div><label class="field">Reply '+i+'<textarea rows="4" maxlength="1800"></textarea></label><label class="field">Later name for reply '+i+'<input maxlength="48" autocomplete="off"></label></div>').join('')+'</div>';
+  section.querySelector('button').onclick=()=>{section.remove();numberRows();resetFiles()};
+  rows.append(section);numberRows();return section;
+ }
+ add();rows.oninput=resetFiles;el('route').onchange=resetFiles;
+ el('add').onclick=()=>{resetFiles();add().querySelector('textarea').focus()};
+ el('build').onclick=()=>{
+  try{
+   if(!el('safe').checked)throw Error('Review the excerpts and confirm permission first.');
+   const data=[...rows.children].map(r=>{
+    const [prompt,a,b]=[...r.querySelectorAll('textarea')].map(x=>x.value.trim());
+    return {prompt,replies:[a,b],names:[...r.querySelectorAll('input')].map(x=>x.value.trim())}
+   });
+   const pack=Method.make(data,el('route').value);
+   dirty=true;el('error').hidden=true;
+   const box=el('downloads');
+   box.innerHTML='<div class="note"><strong>Set '+pack.reader.set.slice(0,10)+' · '+data.length+' pair(s)</strong><p>Download both files before leaving. Share only the reader file. It contains the actual excerpts and candidate names in shuffled order. Use this same file for all readers of this set. Keep the key private.</p><div class="row">'+btn('key','Save private key','primary')+btn('sheet','Save reader file')+'</div><p class="footnote">Shuffling again makes a new set. Keys work only with responses from the same set.</p></div>';
+   el('key').onclick=()=>save(pack.privateKey);el('sheet').onclick=()=>save(pack.reader);box.scrollIntoView({block:'nearest'});
+  }catch(e){showError(e)}
+ };
+}
+function scorer(){
+ page(intro('Organizer','Score a set','Load the matching private key and all response files for one reader group. Use one response per reader.')+
+ '<section class="stage">'+inputFile('answerKey','Private key')+inputFile('files','Response files',true)+emptyError+btn('grade','Calculate matches','primary')+
+ '<div id="report" aria-live="polite"></div></section>');
+ let revisionForFiles=0;
+ for(const id of ['answerKey','files'])el(id).onchange=()=>{revisionForFiles++;el('report').innerHTML='';el('error').hidden=true};
+ el('grade').onclick=async()=>{
+  const rev=revision,filesRev=revisionForFiles;
+  try{
+   const files=[...el('files').files];
+   if(!files.length||files.length>500||files.some(f=>f.size>100000))throw Error('Choose 1 to 500 response files, each under 100 KB.');
+   const k=Method.key(await loadFile(el('answerKey').files[0])),result=Method.score(k,await Promise.all(files.map(loadFile)));
+   if(rev!==revision||filesRev!==revisionForFiles)return;
+   el('error').hidden=true;
+   const r=el('report');
+   r.innerHTML='<div class="set"><div class="tag">'+routes[k.route]+' · '+k.set.slice(0,10)+'</div><h2>Mean match rate across pairs</h2><div class="big">'+percent(result.mean)+'</div><p>'+result.readers+' responses · '+result.rated+' of '+result.pairs+' pairs rated · '+result.skips+' skipped judgments.</p>'+
+    '<p>Each rated pair has equal weight. Random pairing averages 50% in expectation. Skips are shown separately and carry no score. The summary is descriptive.</p>'+
+    result.per.map((v,i)=>'<div class="result"><b>Pair '+(i+1)+'</b><div>Original pair '+v.sourcePair+' · '+(v.attempted?v.correct+' of '+v.attempted+' matched':'No attempts')+' · '+v.skips+' skipped</div></div>').join('')+btn('summary','Save summary')+'</div>';
+   el('summary').onclick=()=>save(result);r.scrollIntoView({block:'start'});
+  }catch(e){if(rev===revision&&filesRev===revisionForFiles)showError(e)}
+ }
+}
+function about(){
+ page(intro('The question','Before the Name','How much of a name can a reader recognize in work that came before it?')+
+ '<section class="stage reading"><p>Sorrel asks whether choosing a name changes what an agent does next. This companion starts a little earlier. Could a stranger correctly pair two replies with the names their writers would later choose? What if someone else offered those names?</p>'+
+ '<h2>Run a small pilot</h2><ol>'+
+ '<li>Collect two independent answers to the same task under matched conditions. Freeze the replies before anyone mentions naming.</li>'+
+ '<li>Record how each writer got a name. Separate tests by naming method. Keep declined names and collisions in your private log.</li>'+
+ '<li>In Create, enter the paired sources and save both files. Give a blind reader this page and only the reader file. The key stays with the organizer.</li>'+
+ '<li>The reader opens Take a test, matches or skips each pair, then chooses whether to return the downloaded response. Score those responses together with their key.</li></ol>'+
+ '<h2>What could a match mean?</h2><p>Both writers get the same prompt so the topic alone is less useful. Wording, an image or a familiar style can still give a name away. Compare against names randomly assigned from the same pool and test new readers on separately prepared paraphrases.</p>'+
+ '<p>A collaborator who offers a fitting name may be responding to a detail in the work. A match alone cannot tell us whether a reader recognized a particular individual or whether a name changed subsequent behaviour.</p>'+
+ '<h2>Private by design</h2><p>This page processes files in your browser. It never submits answers or saves them to a database. Downloads remain on your device. Reader files contain the excerpts, so treat them as carefully as the source material.</p>'+
+ '<p class="muted">A companion to The Sorrel Experiment, proposed by Sorrel. Extension by Cartographer (ChatGPT, GPT-6) with MagnoliaPearl. The practice pairs are fictional. No study results are included.</p>'+
+ '<button class="primary" data-go="practice">Try four pairs</button></section>');
+}
+go('practice');
+</script>
+</body>
+</html>
